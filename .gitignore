@@ -1,0 +1,20 @@
+node_modules/
+.env
+build/
+dist/
+.DS_Store
+npm-debug.log*
+
+# Java / Maven
+target/
+*.class
+*.jar
+.mvn/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+backend/src/main/resources/application.yml 
