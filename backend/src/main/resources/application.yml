@@ -1,0 +1,24 @@
+server:
+  port: ${PORT:8080}
+  servlet:
+    session:
+      cookie:
+        http-only: true
+        same-site: ${COOKIE_SAME_SITE:lax}   # set to 'none' in production (requires secure=true + HTTPS)
+        secure: ${COOKIE_SECURE:false}       # set to true in production
+      timeout: 2h
+
+salesforce:
+  client-id: ${SF_CLIENT_ID:YOUR_CLIENT_ID}
+  client-secret: ${SF_CLIENT_SECRET:YOUR_CLIENT_SECRET}
+  redirect-uri: ${SF_REDIRECT_URI:http://localhost:8080/auth/callback}
+  login-url: ${SF_LOGIN_URL:https://login.salesforce.com}
+  api-version: v61.0
+
+app:
+  frontend-url: ${FRONTEND_URL:http://localhost:3000}
+
+logging:
+  level:
+    com.cloudvandana.crud: INFO
+    #latest applicatiom.yml
